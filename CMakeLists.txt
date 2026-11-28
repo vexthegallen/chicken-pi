@@ -23,7 +23,7 @@ juce_add_plugin(ChickenPie
     VST3_CATEGORIES Fx)
 
 # Embed the song into the plugin binary
-juce_add_binary_data(ChickenPieAudio SOURCES Assets/song.flac)
+juce_add_binary_data(ChickenPieAudio SOURCES Assets/song.flac Assets/bg.jpg)
 
 target_sources(ChickenPie PRIVATE
     Source/PluginProcessor.cpp
